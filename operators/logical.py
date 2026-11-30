@@ -3,7 +3,7 @@
 a = 10
 b = 20
 
-# and - both must be True
+
 print("and:", a > 5 and b > 15)
 
 # or - any one True is enough
