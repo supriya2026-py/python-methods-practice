@@ -75,6 +75,29 @@
 
 #Create a function to check whether a string is a palindrome.
 
+# s = input("enter string: ")
+# if s == s[:: -1]:
+#     print("palindrome")
+# else:
+#     print("not palindrome")
+
+#Create a recursive function to calculate factorial.
+
+def factorial(n):
+
+    if n == 0 or n == 1:
+        return 1
+    
+    else:
+
+        return n * factorial(n - 1)
+
+num = int(input("enter number: "))
+
+print("factorial is:", factorial(num))
+
+
+
 
 
 
