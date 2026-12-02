@@ -98,19 +98,36 @@
 
 # sum of digit of each number
 
-data = 123, 456, 789
+# data = 123, 456, 789
 
-for num in data:
-    sum_of_digits = 0
+# for num in data:
+#     sum_of_digits = 0
 
-    for ch in str(num):
+#     for ch in str(num):
 
-     sum_of_digits += int(ch)
+#      sum_of_digits += int(ch)
 
-    print(num, "->", sum_of_digits)
+#     print(num, "->", sum_of_digits)
 
+# create 2 sets of number find their union & intersection
 
+set1 = {1, 2, 3, 4, 5, 6}
+set2 = {4, 5, 6, 7, 8, 9}
+union_set = set1.union(set2)
+print("union:", union_set)
 
+intersection_set = set1.intersection(set2)
+print("intersection:", intersection_set)
+
+#using while loop reverse the number
+
+# num = 3456
+# reverse = 0
+# while num > 0:
+#   last_digit = num % 10
+#   reverse = reverse * 10 + last_digit
+#   num = num // 10
+# print("reversed number:", reverse)
 
 
 
