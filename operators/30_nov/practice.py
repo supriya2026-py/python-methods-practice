@@ -30,7 +30,7 @@
 
 
 
-# creat a function with default arguments to calculate simple interest
+#creat a function with default arguments to calculate simple interest
 
 # def simple_interest(principal, rate=5, time=1):
 #     si = (principal * rate * time) / 100
@@ -83,19 +83,31 @@
 
 #Create a recursive function to calculate factorial.
 
-def factorial(n):
+# def factorial(n):
 
-    if n == 0 or n == 1:
-        return 1
+#     if n == 0 or n == 1:
+#         return 1
     
-    else:
+#     else:
 
-        return n * factorial(n - 1)
+#         return n * factorial(n - 1)
 
-num = int(input("enter number: "))
+# num = int(input("enter number: "))
 
-print("factorial is:", factorial(num))
+# print("factorial is:", factorial(num))
 
+# sum of digit of each number
+
+data = 123, 456, 789
+
+for num in data:
+    sum_of_digits = 0
+
+    for ch in str(num):
+
+     sum_of_digits += int(ch)
+
+    print(num, "->", sum_of_digits)
 
 
 
