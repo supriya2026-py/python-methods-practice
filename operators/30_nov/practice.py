@@ -121,13 +121,13 @@ print("intersection:", intersection_set)
 
 #using while loop reverse the number
 
-# num = 3456
-# reverse = 0
-# while num > 0:
-#   last_digit = num % 10
-#   reverse = reverse * 10 + last_digit
-#   num = num // 10
-# print("reversed number:", reverse)
+num = 3456
+reverse = 0
+while num > 0:
+  last_digit = num % 10
+  reverse = reverse * 10 + last_digit
+  num = num // 10
+print("reversed number:", reverse)
 
 
 
