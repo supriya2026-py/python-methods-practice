@@ -5,7 +5,7 @@ def execution_time(func):             #this is our decorator
         start = time.time()           #start the stopwatch
         func()                      #original function
         end = time.time()          #stop the stopwatch
-        print("Time taken:", end - start) #print how much time 
+        print("Time taken:", end - start, "seconds")                       #print how much time 
     return wrapper
 
 @execution_time
@@ -14,3 +14,7 @@ def print_numbers():
         print(i)
 
 print_numbers()
+
+
+
+
