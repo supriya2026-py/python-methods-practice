@@ -1,8 +1,8 @@
 #class and objest simplest
 
-class Student:
-    def __init__(self, name):
-        self.name = name
+class Student:                                  # class is a blueprint,  student is name of blueprint
+    def __init__(self, name):                   #__init__ is a constructor , runs automatically , self means a particular object
+        self.name = name                        #self means a particular object
 
     def say_hi(self):
         print("Hi, I am", self.name)
