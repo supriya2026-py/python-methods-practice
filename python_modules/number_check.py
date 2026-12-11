@@ -16,6 +16,7 @@ def is_prime(num):
     if num <= 2:
         return False
     for i in range(3, num):
-        if num % i == 0:
-            return False
-        return True
+     if num % i == 0:
+        return False
+    
+    return True
